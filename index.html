@@ -1,0 +1,476 @@
+<!doctype html>
+<html>
+
+<head>
+    <link href="stylesalee.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+    <!-- =========================
+         CART BUTTON
+         ========================= -->
+
+    <img
+        id="cart-button"
+        src="imagescart.jpg"
+        alt="Cart"
+    >
+
+
+    <!-- =========================
+         DARK OUTSIDE AREA
+         ========================= -->
+
+    <div id="cart-overlay" class="cart-overlay"></div>
+
+
+    <!-- =========================
+         SIDE CART
+         ========================= -->
+
+    <div class="sidecart" id="sidecart">
+
+        <div class="card-content">
+
+            <!-- CART HEADER -->
+
+            <div class="cart-header">
+
+                <div class="header-title">
+                    <h2>your cart</h2>
+                    <span id="item-num">0</span>
+                </div>
+
+                <span id="close-btn" class="closebtn">
+                    &times;
+                </span>
+
+            </div>
+
+
+            <!-- CART ITEMS -->
+
+            <div class="cart-items">
+
+                <!-- ITEM 1 -->
+
+                <div class="cart-item">
+
+                    <button class="remove-item">×</button>
+
+                    <div class="item-img">
+                        <img src="hd.png"/>
+                    </div>
+
+                    <div class="item-details">
+
+                        <p>Wireless Bluetooth Headset</p>
+
+                        <strong>$35.99</strong>
+
+                        <div class="qty">
+
+                            <span class="min">-</span>
+
+                            <strong class="total">1</strong>
+
+                            <span class="add">+</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ITEM 2 -->
+
+                <div class="cart-item">
+
+                    <button class="remove-item">×</button>
+
+                    <div class="item-img">
+                        <img src="pro.png"/>
+                    </div>
+
+                    <div class="item-details">
+
+                        <p>Apple Airpods Pro</p>
+
+                        <strong>$29.99</strong>
+
+                        <div class="qty">
+
+                            <span class="min">-</span>
+
+                            <strong class="total">1</strong>
+
+                            <span class="add">+</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ITEM 3 -->
+
+                <div class="cart-item">
+
+                    <button class="remove-item">×</button>
+
+                    <div class="item-img">
+                        <img src="ab.jpg"/>
+                    </div>
+
+                    <div class="item-details">
+
+                        <p>Bluetooth Neckband</p>
+
+                        <strong>$19.99</strong>
+
+                        <div class="qty">
+
+                            <span class="min">-</span>
+
+                            <strong class="total">1</strong>
+
+                            <span class="add">+</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================
+         PRODUCT 1
+         ========================= -->
+<div class="box10">
+    <div class="row ">
+        
+    <div class="box1">
+
+        <div class="box2">
+            Nearest Saller
+        </div>
+
+        <img
+            style="height:300px; width:300px; padding-top:40px; padding-left:45px;"
+            src="hd.png"
+        >
+
+        <h2 style="text-align:center;">
+            Wireless Bluetooth Headset
+        </h2>
+
+        <p style="color:gray; margin-left:50px;">
+            Shipping in 3-4 days
+        </p>
+
+        <p style="margin-left:50px; margin-top:-15px;">
+            <b>$35.99</b>
+        </p>
+
+        <button
+            type="button"
+            class="box3"
+            style="color:gray"
+        >
+            Add to cart
+        </button>
+
+        <button
+            type="button"
+            class="box4"
+        >
+            Buy Now
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         PRODUCT 2
+         ========================= -->
+
+    <div class="box1">
+
+        <div class="box2">
+            Nearest Saller
+        </div>
+
+        <img
+            style="height:300px; width:300px; padding-top:40px; padding-left:45px;"
+            src="pro.png"
+        >
+
+        <h2 style="text-align:center;">
+            Appleairpods pro
+        </h2>
+
+        <p style="color:gray; margin-left:50px;">
+            Shipping in 3-4 days
+        </p>
+
+        <p style="margin-left:50px; margin-top:-15px;">
+            <b>$29.99</b>
+        </p>
+
+        <button
+            type="button"
+            class="box3"
+            style="color:gray"
+        >
+            Add to cart
+        </button>
+
+        <button
+            type="button"
+            class="box4"
+        >
+            Buy Now
+        </button>
+
+    </div>
+
+
+    <!-- =========================
+         PRODUCT 3
+         ========================= -->
+
+    <div class="box1">
+
+        <div class="box2">
+            Nearest Saller
+        </div>
+
+        <img
+            style="height:300px; width:300px; padding-top:40px; padding-left:45px;"
+            src="ab.jpg"
+        >
+
+        <h2 style="text-align:center;">
+            Bluetooth Neckband
+        </h2>
+
+        <p style="color:gray; margin-left:50px;">
+            Shipping in 3-4 days
+        </p>
+
+        <p style="margin-left:50px; margin-top:-15px;">
+            <b>$19.99</b>
+        </p>
+
+        <button
+            type="button"
+            class="box3"
+            style="color:gray"
+        >
+            Add to cart
+        </button>
+
+        <button
+            type="button"
+            class="box4"
+        >
+            Buy Now
+        </button>
+
+    </div>
+    </div>
+    </div>
+
+
+
+
+    <!-- =========================
+         JAVASCRIPT
+         ========================= -->
+
+    <script>
+
+        const carts =
+            document.getElementsByClassName("box3");
+
+        const mins =
+            document.getElementsByClassName("min");
+
+        const adds =
+            document.getElementsByClassName("add");
+
+        const totals =
+            document.getElementsByClassName("total");
+
+        const cartItems =
+            document.getElementsByClassName("cart-item");
+
+        const removeButtons =
+            document.getElementsByClassName("remove-item");
+
+
+        const sidecart =
+            document.getElementById("sidecart");
+
+        const cartButton =
+            document.getElementById("cart-button");
+
+        const closeBtn =
+            document.getElementById("close-btn");
+
+        const overlay =
+            document.getElementById("cart-overlay");
+
+
+        /* =========================
+           OPEN CART
+           ========================= */
+
+        function openCart() {
+
+            sidecart.classList.add("active");
+
+            overlay.classList.add("active");
+
+        }
+
+
+        /* =========================
+           CLOSE CART
+           ========================= */
+
+        function closeCart() {
+
+            sidecart.classList.remove("active");
+
+            overlay.classList.remove("active");
+
+        }
+
+
+        /* =========================
+           CLICK CART IMAGE
+           ========================= */
+
+        cartButton.onclick = function() {
+
+            openCart();
+            
+
+        };
+
+
+        /* =========================
+           CLICK X
+           ========================= */
+
+        closeBtn.onclick = function() {
+
+            closeCart();
+
+        };
+
+
+        /* =========================
+           CLICK OUTSIDE CART
+           ========================= */
+
+        overlay.onclick = function() {
+
+            closeCart();
+
+        };
+
+
+        /* =========================
+           ADD TO CART
+           ========================= */
+
+        for (let i = 0; i < carts.length; i++) {
+
+            carts[i].onclick = function() {
+
+                if (cartItems[i]) {
+
+                    cartItems[i].classList.add("show");
+                    
+
+                }
+
+                openCart();
+
+            };
+
+        }
+
+
+        /* =========================
+           REMOVE ITEM
+           ========================= */
+
+        for (let i = 0; i < removeButtons.length; i++) {
+
+            removeButtons[i].onclick = function() {
+
+                cartItems[i].classList.remove("show");
+
+            };
+
+        }
+
+
+        /* =========================
+           MINUS
+           ========================= */
+
+        for (let i = 0; i < mins.length; i++) {
+
+            mins[i].onclick = function() {
+
+                let quantity =
+                    Number(totals[i].innerText);
+
+                if (quantity > 1) {
+
+                    totals[i].innerText =
+                        quantity - 1;
+
+                }
+
+            };
+
+        }
+
+
+        /* =========================
+           PLUS
+           ========================= */
+
+        for (let i = 0; i < adds.length; i++) {
+
+            adds[i].onclick = function() {
+
+                let quantity =
+                    Number(totals[i].innerText);
+
+                totals[i].innerText =
+                    quantity + 1;
+
+            };
+
+        }
+
+    </script>
+
+</body>
+
+</html>
